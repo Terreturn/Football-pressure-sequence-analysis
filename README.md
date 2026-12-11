@@ -2,6 +2,8 @@
 
 SPN uses StatsBomb events and 360 freeze frames to predict how a pressing sequence will end and to score a presser’s positioning. Follow one sequence from its first freeze frame through the 26 model inputs to its predicted outcome, then explore team and player results across all 64 matches of the 2022 FIFA World Cup.
 
+![Figure 1. Pressure, passing, player space and team shape form a structural pressure network. XGBoost uses network features to predict success, failure or neither for a pressing sequence.](docs/figures/structural-pressure-network.png)
+
 **[View the World Cup sample workflow](tests/Sample_workflow.ipynb)** · [Run the notebook locally](#sample-workflow)
 
 ## Sample workflow
