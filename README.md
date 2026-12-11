@@ -4,7 +4,7 @@ SPN uses StatsBomb events and 360 freeze frames to predict how a pressing sequen
 
 ![Figure 1. Pressure, passing, player space and team shape form a structural pressure network. XGBoost uses network features to predict success, failure or neither for a pressing sequence.](docs/figures/structural-pressure-network.png)
 
-**[View the World Cup sample workflow](tests/Sample_workflow.ipynb)** · [Run the notebook locally](#sample-workflow)
+[Read the paper on arXiv](https://arxiv.org/abs/2611.39934) · **[View the World Cup sample workflow](tests/Sample_workflow.ipynb)** · [Run the notebook locally](#sample-workflow)
 
 ## Sample workflow
 
